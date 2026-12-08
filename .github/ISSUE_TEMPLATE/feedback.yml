@@ -1,0 +1,50 @@
+name: Question, feedback or correction
+description: Ask about Seats 2026, tell us what was helpful, or report a number that looks wrong.
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for writing. Issues here are **public**: please do not include phone numbers, addresses or other personal details.
+        Seats 2026 is an independent hobby project. It is not a prediction; the real map will be drawn by the Delimitation Commission.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is this about?
+      options:
+        - A question
+        - Feedback (helpful, not helpful, ideas)
+        - A number or place that looks wrong
+        - Data or method
+    validations:
+      required: true
+  - type: dropdown
+    id: state
+    attributes:
+      label: State
+      options:
+        - Gujarat
+        - Assam
+        - Not about one state
+  - type: dropdown
+    id: view
+    attributes:
+      label: Which view were you using?
+      options:
+        - Voter
+        - MLA or MP
+        - Journalist or researcher
+        - Not sure / another page
+  - type: input
+    id: place
+    attributes:
+      label: Place, MLA seat or MP seat (if any)
+      placeholder: e.g. Navrangpura, Ahmedabad; or MLA seat 2 Mandvi
+  - type: textarea
+    id: message
+    attributes:
+      label: Your message
+      description: For a number that looks wrong, say what you expected and where it comes from.
+    validations:
+      required: true
