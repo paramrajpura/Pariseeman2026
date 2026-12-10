@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What could change this · Seats 2026</title>
+<meta name="description" content="The risks, assumptions and known limitations behind the Seats 2026 maps, each with its status and source.">
+<meta property="og:title" content="What could change this · Seats 2026">
+<meta property="og:description" content="The risks, assumptions and known limitations behind the Seats 2026 maps, each with its status and source.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://paramrajpura.github.io/Pariseeman2026/changes.html">
+<meta property="og:image" content="https://paramrajpura.github.io/Pariseeman2026/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://paramrajpura.github.io/Pariseeman2026/og-card.png">
+<link rel="stylesheet" href="style.css?v=17">
+</head>
+<body>
+<nav class="nav wrap"></nav>
+<div id="u1" class="u1"></div>
+<header class="top"><div class="wrap">
+  <p class="kicker" id="kicker">Delimitation 2026 · what could change this</p>
+  <h1>What could change this <span>and how sure we are</span></h1>
+  <p class="lede">Our maps follow the law where it is clear. Where it is silent, we made choices, and some of our data is weaker
+    than we would like. Every one of them is listed here with a status, so you can judge the maps for yourself.</p>
+  <p class="legendline">
+    <span class="badge b-law">Set by law</span> the law or Constitution decides it ·
+    <span class="badge b-ours">Our assumption</span> the law is silent; we chose ·
+    <span class="badge b-watch">Watching</span> could change with the news ·
+    <span class="badge b-limit">Known limitation</span> our data is weaker here ·
+    <a class="askpill" href="#">open question</a> we want expert input</p>
+  <p class="muted" id="asof"></p>
+</div></header>
+<main class="wrap" id="list"></main>
+<footer class="wrap foot"><span>Each item is kept in one file (scripts/assumptions.py) and cites its entry in the project's decision register (D-numbers).</span></footer>
+<script src="common.js?v=10"></script>
+<script>
+(async () => {
+  renderNav("changes.html");
+  const { asOf, items } = await loadAssumptions();
+  document.getElementById("kicker").textContent = `Delimitation 2026 · ${STATES[STATE]} · what could change this`;
+  document.getElementById("asof").textContent = `As of ${asOf}. ${items.length} items for ${STATES[STATE]}.`;
+  const out = [];
+  for (const [kind, [head, sub]] of Object.entries(KIND_HEAD)) {
+    const rows = items.filter((i) => i.kind === kind);
+    if (!rows.length) continue;
+    out.push(`<section><h2>${head}</h2><p class="sub">${sub}</p>` + rows.map((i) => `
+      <article class="item${i.rank === 0 ? " headline-item" : ""}" id="${i.id}">
+        <h3>${i.rank === 0 ? "Main difference from today's map: " : ""}${esc(i.title)}</h3>
+        <p>${badge(i.status)}${i.expert ? ` <a class="askpill" href="${href("input.html", i.id)}">open question: we want input</a>` : ""}</p>
+        <p>${esc(i.text)}</p>
+        <p class="refs">Decision register: ${i.refs.map(esc).join(", ")}</p>
+      </article>`).join("") + "</section>");
+  }
+  document.getElementById("list").innerHTML = out.join("");
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+})().catch((e) => { document.getElementById("list").textContent = `Could not load the list (${e.message}).`; });
+</script>
+</body>
+</html>

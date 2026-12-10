@@ -1,0 +1,1612 @@
+{
+ "state": {
+  "slug": "bihar",
+  "name": "Bihar",
+  "bounds": [
+   [
+    83.323,
+    24.258
+   ],
+   [
+    88.296,
+    27.448
+   ]
+  ],
+  "baseline_year": 2008,
+  "districts_today": 38,
+  "subdistrict_word": "block"
+ },
+ "pc_ensemble": {
+  "plans": 200,
+  "per_pc": "variable",
+  "pieces": [
+   {
+    "acs": 365,
+    "pcs": 60,
+    "fixed": false,
+    "dev_state_pct": 0.0
+   }
+  ],
+  "acs_per_pc": {
+   "5": 28,
+   "6": 10944,
+   "7": 1028
+  },
+  "share_crossing": 0.53,
+  "target_share_baseline": 0.525,
+  "max_abs_dev_state_pct": {
+   "median": 9.9,
+   "max": 10.0
+  },
+  "dropped_plans": {}
+ },
+ "generated": "2026-12-10T13:17+05:30",
+ "plan_tag": "rep",
+ "seats": {
+  "assembly_2008": 243,
+  "assembly_2026": 365,
+  "lok_sabha_2008": 40,
+  "lok_sabha_2026": 60,
+  "sc_2008": 38,
+  "st_2008": 2,
+  "sc_2026": 58,
+  "st_2026": 5
+ },
+ "state_average_2026": 285204,
+ "population_2011": 104099452,
+ "by_2008_district": {},
+ "district_vintage": "current",
+ "districts": [
+  {
+   "id": "188",
+   "name": "Araria",
+   "population": 2811569,
+   "seats_2026": 10,
+   "exact_quota": 9.858,
+   "heading_2008": "Araria",
+   "headings_2008": [
+    "Araria",
+    "Purnia"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 6.1,
+   "sc_2026": {
+    "p0": 1.0,
+    "p5": 1.0,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 1.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "189",
+   "name": "Aurangabad",
+   "population": 2540073,
+   "seats_2026": 9,
+   "exact_quota": 8.906,
+   "heading_2008": "Aurangabad",
+   "headings_2008": [
+    "Aurangabad"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 6.0,
+   "sc_2026": {
+    "p0": 2.0,
+    "p5": 2.0,
+    "p25": 2.0,
+    "p50": 2.0,
+    "p75": 2.0,
+    "p95": 2.0,
+    "p100": 2.0,
+    "mean": 2.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "190",
+   "name": "Banka",
+   "population": 2034763,
+   "seats_2026": 7,
+   "exact_quota": 7.134,
+   "heading_2008": "Banka",
+   "headings_2008": [
+    "Banka"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 5.0,
+   "sc_2026": {
+    "p0": 1.0,
+    "p5": 1.0,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 1.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 0.207
+   },
+   "sc_2008": 1.0,
+   "st_2008": 1.0
+  },
+  {
+   "id": "191",
+   "name": "Begusarai",
+   "population": 2970541,
+   "seats_2026": 10,
+   "exact_quota": 10.415,
+   "heading_2008": "Begusarai",
+   "headings_2008": [
+    "Begusarai",
+    "Samastipur"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 7.1,
+   "sc_2026": {
+    "p0": 2.0,
+    "p5": 2.0,
+    "p25": 2.0,
+    "p50": 2.0,
+    "p75": 2.0,
+    "p95": 2.0,
+    "p100": 2.0,
+    "mean": 2.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "192",
+   "name": "Bhagalpur",
+   "population": 3037766,
+   "seats_2026": 11,
+   "exact_quota": 10.651,
+   "heading_2008": "Bhagalpur",
+   "headings_2008": [
+    "Bhagalpur"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 7.0,
+   "sc_2026": {
+    "p0": 1.0,
+    "p5": 1.0,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 1.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 0.7125
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "193",
+   "name": "Bhojpur",
+   "population": 2728407,
+   "seats_2026": 10,
+   "exact_quota": 9.567,
+   "heading_2008": "Bhojpur",
+   "headings_2008": [
+    "Bhojpur"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 7.0,
+   "sc_2026": {
+    "p0": 2.0,
+    "p5": 2.0,
+    "p25": 2.0,
+    "p50": 2.0,
+    "p75": 2.0,
+    "p95": 2.0,
+    "p100": 2.0,
+    "mean": 2.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "194",
+   "name": "Buxar",
+   "population": 1706352,
+   "seats_2026": 6,
+   "exact_quota": 5.983,
+   "heading_2008": "Buxar",
+   "headings_2008": [
+    "Buxar"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 4.0,
+   "sc_2026": {
+    "p0": 1.0,
+    "p5": 1.0,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 1.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "195",
+   "name": "Darbhanga",
+   "population": 3937385,
+   "seats_2026": 14,
+   "exact_quota": 13.806,
+   "heading_2008": "Darbhanga",
+   "headings_2008": [
+    "Darbhanga",
+    "Samastipur"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 10.0,
+   "sc_2026": {
+    "p0": 2.0,
+    "p5": 2.0,
+    "p25": 2.0,
+    "p50": 2.0,
+    "p75": 2.0,
+    "p95": 2.0,
+    "p100": 2.0,
+    "mean": 2.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "196",
+   "name": "Gaya",
+   "population": 4391418,
+   "seats_2026": 15,
+   "exact_quota": 15.397,
+   "heading_2008": "Gaya",
+   "headings_2008": [
+    "Gaya"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 10.0,
+   "sc_2026": {
+    "p0": 5.0,
+    "p5": 5.0,
+    "p25": 5.0,
+    "p50": 5.0,
+    "p75": 5.0,
+    "p95": 5.0,
+    "p100": 5.0,
+    "mean": 5.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 3.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "197",
+   "name": "Gopalganj",
+   "population": 2562012,
+   "seats_2026": 9,
+   "exact_quota": 8.983,
+   "heading_2008": "Gopalganj",
+   "headings_2008": [
+    "Gopalganj",
+    "Siwan"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 6.1,
+   "sc_2026": {
+    "p0": 1.0,
+    "p5": 1.0,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 1.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "198",
+   "name": "Jamui",
+   "population": 1760405,
+   "seats_2026": 6,
+   "exact_quota": 6.172,
+   "heading_2008": "Jamui",
+   "headings_2008": [
+    "Jamui"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 4.0,
+   "sc_2026": {
+    "p0": 1.0,
+    "p5": 1.0,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 1.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 0.7252
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "199",
+   "name": "Jehanabad",
+   "population": 1125313,
+   "seats_2026": 4,
+   "exact_quota": 3.946,
+   "heading_2008": "Jehanabad",
+   "headings_2008": [
+    "Jehanabad"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 3.0,
+   "sc_2026": {
+    "p0": 1.0,
+    "p5": 1.0,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 1.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "200",
+   "name": "Kaimur (Bhabua)",
+   "population": 1626384,
+   "seats_2026": 6,
+   "exact_quota": 5.703,
+   "heading_2008": "Kaimur (Bhabua)",
+   "headings_2008": [
+    "Kaimur (Bhabua)"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 4.0,
+   "sc_2026": {
+    "p0": 1.0,
+    "p5": 1.0,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 1.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 0.3257
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "201",
+   "name": "Katihar",
+   "population": 3071029,
+   "seats_2026": 11,
+   "exact_quota": 10.768,
+   "heading_2008": "Katihar",
+   "headings_2008": [
+    "Katihar"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 7.0,
+   "sc_2026": {
+    "p0": 1.0,
+    "p5": 1.0,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 1.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 1.0,
+    "p100": 2.0,
+    "mean": 0.1928
+   },
+   "sc_2008": 1.0,
+   "st_2008": 1.0
+  },
+  {
+   "id": "202",
+   "name": "Khagaria",
+   "population": 1666886,
+   "seats_2026": 6,
+   "exact_quota": 5.845,
+   "heading_2008": "Khagaria",
+   "headings_2008": [
+    "Khagaria"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 4.0,
+   "sc_2026": {
+    "p0": 1.0,
+    "p5": 1.0,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 1.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "203",
+   "name": "Kishanganj",
+   "population": 1690400,
+   "seats_2026": 6,
+   "exact_quota": 5.927,
+   "heading_2008": "Kishanganj",
+   "headings_2008": [
+    "Kishanganj"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 4.0,
+   "sc_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 0.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "204",
+   "name": "Lakhisarai",
+   "population": 1000912,
+   "seats_2026": 3,
+   "exact_quota": 3.509,
+   "heading_2008": "Lakhisarai",
+   "headings_2008": [
+    "Lakhisarai",
+    "Sheikhpura"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 2.1,
+   "sc_2026": {
+    "p0": 1.0,
+    "p5": 1.0,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 1.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 0.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "205",
+   "name": "Madhepura",
+   "population": 2001762,
+   "seats_2026": 7,
+   "exact_quota": 7.019,
+   "heading_2008": "Madhepura",
+   "headings_2008": [
+    "Madhepura"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 4.0,
+   "sc_2026": {
+    "p0": 1.0,
+    "p5": 1.0,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 1.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "206",
+   "name": "Madhubani",
+   "population": 4487379,
+   "seats_2026": 16,
+   "exact_quota": 15.734,
+   "heading_2008": "Madhubani",
+   "headings_2008": [
+    "Madhubani"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 10.0,
+   "sc_2026": {
+    "p0": 2.0,
+    "p5": 2.0,
+    "p25": 2.0,
+    "p50": 2.0,
+    "p75": 2.0,
+    "p95": 2.0,
+    "p100": 2.0,
+    "mean": 2.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "207",
+   "name": "Munger",
+   "population": 1367765,
+   "seats_2026": 5,
+   "exact_quota": 4.796,
+   "heading_2008": "Munger",
+   "headings_2008": [
+    "Munger"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 3.0,
+   "sc_2026": {
+    "p0": 1.0,
+    "p5": 1.0,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 1.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 0.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "208",
+   "name": "Muzaffarpur",
+   "population": 4801062,
+   "seats_2026": 17,
+   "exact_quota": 16.834,
+   "heading_2008": "Muzaffarpur",
+   "headings_2008": [
+    "Muzaffarpur",
+    "Sitamarhi"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 11.1,
+   "sc_2026": {
+    "p0": 3.0,
+    "p5": 3.0,
+    "p25": 3.0,
+    "p50": 3.0,
+    "p75": 3.0,
+    "p95": 3.0,
+    "p100": 3.0,
+    "mean": 3.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 2.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "209",
+   "name": "Nalanda",
+   "population": 2877653,
+   "seats_2026": 10,
+   "exact_quota": 10.09,
+   "heading_2008": "Nalanda",
+   "headings_2008": [
+    "Nalanda"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 6.9,
+   "sc_2026": {
+    "p0": 2.0,
+    "p5": 2.0,
+    "p25": 2.0,
+    "p50": 2.0,
+    "p75": 2.0,
+    "p95": 2.0,
+    "p100": 2.0,
+    "mean": 2.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "210",
+   "name": "Nawada",
+   "population": 2219146,
+   "seats_2026": 8,
+   "exact_quota": 7.781,
+   "heading_2008": "Nawada",
+   "headings_2008": [
+    "Nawada"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 5.0,
+   "sc_2026": {
+    "p0": 2.0,
+    "p5": 2.0,
+    "p25": 2.0,
+    "p50": 2.0,
+    "p75": 2.0,
+    "p95": 2.0,
+    "p100": 2.0,
+    "mean": 2.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "211",
+   "name": "Pashchim Champaran",
+   "population": 3935042,
+   "seats_2026": 14,
+   "exact_quota": 13.797,
+   "heading_2008": "Pashchim Champaran",
+   "headings_2008": [
+    "Pashchim Champaran"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 9.0,
+   "sc_2026": {
+    "p0": 2.0,
+    "p5": 2.0,
+    "p25": 2.0,
+    "p50": 2.0,
+    "p75": 2.0,
+    "p95": 2.0,
+    "p100": 2.0,
+    "mean": 2.0
+   },
+   "st_2026": {
+    "p0": 1.0,
+    "p5": 2.0,
+    "p25": 2.0,
+    "p50": 3.0,
+    "p75": 3.0,
+    "p95": 4.0,
+    "p100": 4.0,
+    "mean": 2.8367
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "212",
+   "name": "Patna",
+   "population": 5838465,
+   "seats_2026": 20,
+   "exact_quota": 20.471,
+   "heading_2008": "Patna",
+   "headings_2008": [
+    "Patna",
+    "Nalanda",
+    "Arwal"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 14.1,
+   "sc_2026": {
+    "p0": 3.0,
+    "p5": 3.0,
+    "p25": 3.0,
+    "p50": 3.0,
+    "p75": 3.0,
+    "p95": 3.0,
+    "p100": 3.0,
+    "mean": 3.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 2.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "213",
+   "name": "Purbi Champaran",
+   "population": 5099371,
+   "seats_2026": 18,
+   "exact_quota": 17.88,
+   "heading_2008": "Purbi Champaran",
+   "headings_2008": [
+    "Purbi Champaran"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 12.0,
+   "sc_2026": {
+    "p0": 2.0,
+    "p5": 2.0,
+    "p25": 2.0,
+    "p50": 2.0,
+    "p75": 2.0,
+    "p95": 2.0,
+    "p100": 2.0,
+    "mean": 2.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "214",
+   "name": "Purnia",
+   "population": 3264619,
+   "seats_2026": 11,
+   "exact_quota": 11.447,
+   "heading_2008": "Purnia",
+   "headings_2008": [
+    "Purnia"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 6.9,
+   "sc_2026": {
+    "p0": 1.0,
+    "p5": 1.0,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 1.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "215",
+   "name": "Rohtas",
+   "population": 2959918,
+   "seats_2026": 10,
+   "exact_quota": 10.378,
+   "heading_2008": "Rohtas",
+   "headings_2008": [
+    "Rohtas",
+    "Kaimur (Bhabua)"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 7.1,
+   "sc_2026": {
+    "p0": 2.0,
+    "p5": 2.0,
+    "p25": 2.0,
+    "p50": 2.0,
+    "p75": 2.0,
+    "p95": 2.0,
+    "p100": 2.0,
+    "mean": 2.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "216",
+   "name": "Saharsa",
+   "population": 1900661,
+   "seats_2026": 7,
+   "exact_quota": 6.664,
+   "heading_2008": "Saharsa",
+   "headings_2008": [
+    "Saharsa",
+    "Khagaria"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 4.1,
+   "sc_2026": {
+    "p0": 1.0,
+    "p5": 1.0,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 1.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "217",
+   "name": "Samastipur",
+   "population": 4261566,
+   "seats_2026": 15,
+   "exact_quota": 14.942,
+   "heading_2008": "Samastipur",
+   "headings_2008": [
+    "Samastipur",
+    "Darbhanga"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 9.9,
+   "sc_2026": {
+    "p0": 3.0,
+    "p5": 3.0,
+    "p25": 3.0,
+    "p50": 3.0,
+    "p75": 3.0,
+    "p95": 3.0,
+    "p100": 3.0,
+    "mean": 3.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 2.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "218",
+   "name": "Saran",
+   "population": 3951862,
+   "seats_2026": 14,
+   "exact_quota": 13.856,
+   "heading_2008": "Saran",
+   "headings_2008": [
+    "Saran"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 10.0,
+   "sc_2026": {
+    "p0": 2.0,
+    "p5": 2.0,
+    "p25": 2.0,
+    "p50": 2.0,
+    "p75": 2.0,
+    "p95": 2.0,
+    "p100": 2.0,
+    "mean": 2.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "219",
+   "name": "Sheikhpura",
+   "population": 636342,
+   "seats_2026": 2,
+   "exact_quota": 2.231,
+   "heading_2008": "Sheikhpura",
+   "headings_2008": [
+    "Sheikhpura"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 2.0,
+   "sc_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 0.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "220",
+   "name": "Sheohar",
+   "population": 656246,
+   "seats_2026": 2,
+   "exact_quota": 2.301,
+   "heading_2008": "Sheohar",
+   "headings_2008": [
+    "Sheohar"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 1.0,
+   "sc_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 0.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "221",
+   "name": "Sitamarhi",
+   "population": 3423574,
+   "seats_2026": 12,
+   "exact_quota": 12.004,
+   "heading_2008": "Sitamarhi",
+   "headings_2008": [
+    "Sitamarhi"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 7.9,
+   "sc_2026": {
+    "p0": 1.0,
+    "p5": 1.0,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 1.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "222",
+   "name": "Siwan",
+   "population": 3330464,
+   "seats_2026": 12,
+   "exact_quota": 11.677,
+   "heading_2008": "Siwan",
+   "headings_2008": [
+    "Siwan"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 7.9,
+   "sc_2026": {
+    "p0": 1.0,
+    "p5": 1.0,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 1.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "223",
+   "name": "Supaul",
+   "population": 2229076,
+   "seats_2026": 8,
+   "exact_quota": 7.816,
+   "heading_2008": "Supaul",
+   "headings_2008": [
+    "Supaul",
+    "Araria"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 5.1,
+   "sc_2026": {
+    "p0": 1.0,
+    "p5": 1.0,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 1.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 1.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "224",
+   "name": "Vaishali",
+   "population": 3495021,
+   "seats_2026": 12,
+   "exact_quota": 12.254,
+   "heading_2008": "Vaishali",
+   "headings_2008": [
+    "Vaishali",
+    "Samastipur"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 8.0,
+   "sc_2026": {
+    "p0": 3.0,
+    "p5": 3.0,
+    "p25": 3.0,
+    "p50": 3.0,
+    "p75": 3.0,
+    "p95": 3.0,
+    "p100": 3.0,
+    "mean": 3.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 2.0,
+   "st_2008": 0.0
+  },
+  {
+   "id": "611",
+   "name": "Arwal",
+   "population": 700843,
+   "seats_2026": 2,
+   "exact_quota": 2.457,
+   "heading_2008": "Arwal",
+   "headings_2008": [
+    "Arwal"
+   ],
+   "basis_2008": "approximate (population share of each 2008 seat now in this district)",
+   "acs_2008": 2.0,
+   "sc_2026": {
+    "p0": 1.0,
+    "p5": 1.0,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0,
+    "p100": 1.0,
+    "mean": 1.0
+   },
+   "st_2026": {
+    "p0": 0.0,
+    "p5": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p95": 0.0,
+    "p100": 0.0,
+    "mean": 0.0
+   },
+   "sc_2008": 0.0,
+   "st_2008": 0.0
+  }
+ ],
+ "district_meta": {
+  "188": {
+   "units": 747,
+   "samples": 200
+  },
+  "189": {
+   "units": 1853,
+   "samples": 200
+  },
+  "190": {
+   "units": 2113,
+   "samples": 200
+  },
+  "191": {
+   "units": 1210,
+   "samples": 200
+  },
+  "192": {
+   "units": 1598,
+   "samples": 200
+  },
+  "193": {
+   "units": 1273,
+   "samples": 200
+  },
+  "194": {
+   "units": 1136,
+   "samples": 200
+  },
+  "195": {
+   "units": 1319,
+   "samples": 200
+  },
+  "196": {
+   "units": 3000,
+   "samples": 200
+  },
+  "197": {
+   "units": 1539,
+   "samples": 200
+  },
+  "198": {
+   "units": 1509,
+   "samples": 200
+  },
+  "199": {
+   "units": 586,
+   "samples": 200
+  },
+  "200": {
+   "units": 1698,
+   "samples": 200
+  },
+  "201": {
+   "units": 1594,
+   "samples": 200
+  },
+  "202": {
+   "units": 304,
+   "samples": 200
+  },
+  "203": {
+   "units": 775,
+   "samples": 200
+  },
+  "204": {
+   "units": 474,
+   "samples": 200
+  },
+  "205": {
+   "units": 442,
+   "samples": 200
+  },
+  "206": {
+   "units": 1119,
+   "samples": 200
+  },
+  "207": {
+   "units": 908,
+   "samples": 200
+  },
+  "208": {
+   "units": 1865,
+   "samples": 200
+  },
+  "209": {
+   "units": 1120,
+   "samples": 200
+  },
+  "210": {
+   "units": 1090,
+   "samples": 200
+  },
+  "211": {
+   "units": 1492,
+   "samples": 200
+  },
+  "212": {
+   "units": 1737,
+   "samples": 200
+  },
+  "213": {
+   "units": 1303,
+   "samples": 200
+  },
+  "214": {
+   "units": 1382,
+   "samples": 200
+  },
+  "215": {
+   "units": 2109,
+   "samples": 200
+  },
+  "216": {
+   "units": 508,
+   "samples": 200
+  },
+  "217": {
+   "units": 1253,
+   "samples": 200
+  },
+  "218": {
+   "units": 1825,
+   "samples": 200
+  },
+  "219": {
+   "units": 316,
+   "samples": 200
+  },
+  "220": {
+   "units": 204,
+   "samples": 200
+  },
+  "221": {
+   "units": 842,
+   "samples": 200
+  },
+  "222": {
+   "units": 1533,
+   "samples": 200
+  },
+  "223": {
+   "units": 554,
+   "samples": 200
+  },
+  "224": {
+   "units": 1608,
+   "samples": 200
+  },
+  "611": {
+   "units": 317,
+   "samples": 200
+  }
+ },
+ "ensemble": {
+  "statewide_plans": 4000,
+  "per_plan": {
+   "acs_outside_state_band": {
+    "p0": 25.0,
+    "p5": 33.0,
+    "p25": 37.0,
+    "p50": 40.0,
+    "p75": 43.0,
+    "p95": 47.0,
+    "p100": 57.0,
+    "mean": 39.7845
+   },
+   "max_abs_dev_state_pct": {
+    "p0": 22.8836,
+    "p5": 24.6266,
+    "p25": 26.7218,
+    "p50": 28.1816,
+    "p75": 30.1541,
+    "p95": 34.2513,
+    "p100": 34.8936,
+    "mean": 28.641
+   },
+   "subdistrict_splits": {
+    "p0": 554.0,
+    "p5": 584.0,
+    "p25": 597.0,
+    "p50": 607.0,
+    "p75": 617.0,
+    "p95": 631.0,
+    "p100": 659.0,
+    "mean": 607.3568
+   },
+   "mean_polsby_popper": {
+    "p0": 0.2347,
+    "p5": 0.2408,
+    "p25": 0.244,
+    "p50": 0.2462,
+    "p75": 0.2485,
+    "p95": 0.2518,
+    "p100": 0.2579,
+    "mean": 0.2462
+   }
+  },
+  "representative": {
+   "acs_outside_state_band": 35,
+   "max_abs_dev_state_pct": 27.98,
+   "subdistrict_splits": 606,
+   "mean_polsby_popper": 0.2458
+  },
+  "worst_rhat": 1.0363,
+  "all_converged": true,
+  "partial_chains": {}
+ }
+}

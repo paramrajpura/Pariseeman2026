@@ -1,0 +1,18 @@
+[
+  {
+    "start": "2026-12-10",
+    "end": "2026-12-31",
+    "states": ["gujarat"],
+    "text": "Gujarat's Assembly ratified the delimitation amendment on 10 December.",
+    "link": "https://prsindia.org/billtrack",
+    "link_text": "Bill texts (PRS)"
+  },
+  {
+    "start": "2026-12-07",
+    "end": "2026-12-31",
+    "states": ["assam", "bihar"],
+    "text": "{state}'s Assembly ratified the delimitation amendment on 7 December.",
+    "link": "https://prsindia.org/billtrack",
+    "link_text": "Bill texts (PRS)"
+  }
+]

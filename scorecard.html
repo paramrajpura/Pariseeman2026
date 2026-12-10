@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Draft Scorecard</title>
+<meta name="description" content="How the Delimitation Commission's Gujarat draft compares with thousands of rule-following maps, district by district.">
+<meta property="og:title" content="Draft scorecard · Seats 2026">
+<meta property="og:description" content="How the Delimitation Commission's Gujarat draft compares with thousands of rule-following maps, district by district.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://paramrajpura.github.io/Pariseeman2026/scorecard.html">
+<meta property="og:image" content="https://paramrajpura.github.io/Pariseeman2026/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://paramrajpura.github.io/Pariseeman2026/og-card.png">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="style.css?v=17">
+<link rel="stylesheet" href="scorecard.css?v=3">
+</head>
+<body>
+<nav class="nav wrap"></nav>
+<div id="example" class="example" hidden></div>
+
+<header class="top">
+  <div class="wrap">
+    <p class="kicker">Delimitation 2026 · Gujarat · draft scorecard</p>
+    <h1>How does the draft compare? <span id="plan-label"></span></h1>
+    <p class="lede">We check the draft two ways. <b>Rule checks</b>: does it follow the rules the Commission itself uses? <b>Typicality</b>:
+      in each district, is it like the thousands of maps that follow the same rules, or an outlier?</p>
+    <div class="pick"><label for="plan">Plan</label> <select id="plan"></select></div>
+    <div class="verdict" id="verdict"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>Findings</h2>
+    <p class="sub">Every finding is a pattern, not proof of intent. "Unusual" = rarer than 1 in 100 rule-following plans; "extreme" = rarer than 1 in 1,000.</p>
+    <div class="filters" id="filters"></div>
+    <ol class="flags" id="flags"></ol>
+  </section>
+
+  <section>
+    <h2>Before and after: today's MLA seats</h2>
+    <p class="sub">For each MLA seat on today's map: the share of Scheduled Castes (SC) and Scheduled Tribes (ST) today, and the average SC (ST) share of
+      the plan's MLA seats where its SC (ST) residents would live. The grey range is what thousands of rule-following maps give for the same people.
+      A value outside the range is a reason to ask the Commission for an explanation, not evidence of intent. Only SC and ST are measured (D-050).</p>
+    <div id="bacal"></div>
+    <p><label>Find a seat <input id="baq" type="search" placeholder="Name or number" style="font:inherit;padding:4px 8px"></label>
+      <label style="margin-left:12px"><input type="checkbox" id="baonly"> only seats with a finding</label></p>
+    <div class="tablewrap"><table id="batab" class="batab"></table></div>
+  </section>
+
+  <section>
+    <h2>District by district</h2>
+    <p class="sub">The bar shows where the draft sits among rule-following plans for that district (left = better, right = worse). Click a district for detail.</p>
+    <div class="tablewrap"><table id="dtab"></table></div>
+    <div id="ddetail" class="ddetail" hidden></div>
+  </section>
+
+  <section>
+    <h2>Map</h2>
+    <p class="sub">The plan's constituencies. Click one for its numbers. Districts with findings are outlined in red.</p>
+    <div class="mapbox" style="height:560px"><div id="smap" class="map"></div><div class="wm" id="smapwm">Plan under review</div></div>
+  </section>
+
+  <section class="method">
+    <h2>How the scorecard works</h2>
+    <ul>
+      <li><b>Comparison set:</b> thousands of maps drawn by computer with the same rules: seats per district by population, every seat within ±10% of the district average, contiguous, inside one district (2008 practice).</li>
+      <li><b>Tests per district:</b> boundary length, population balance, compactness (average and worst seat), taluka splits, talukas that rule-following maps almost never split, and the pattern of SC and ST shares across seats (packing or cracking).</li>
+      <li><b>Calibration:</b> we run the same tests on the rule-following maps themselves. That tells you how many findings a fair map gets by chance (shown above).</li>
+      <li><b>Reserved seats:</b> we apply the Commission's own published method (SC seats shared among districts by SC population, then the highest-share seats; ST seats statewide by highest share) to the draft's boundaries and compare.</li>
+      <li><b>Limits:</b> a draft that uses different rules (new districts, another tolerance) will differ for that reason; the rule checks name it. City interiors outside Ahmedabad and Rajkot are estimated.</li>
+    </ul>
+  </section>
+</main>
+<footer class="wrap foot"><span id="gen"></span></footer>
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="common.js?v=10"></script>
+<script>renderNav("scorecard.html");</script>
+<script src="scorecard.js?v=6"></script>
+</body>
+</html>

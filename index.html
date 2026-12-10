@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seats 2026: delimitation audit</title>
+<meta name="description" content="Every state is set to get 50% more MLA seats (state Assembly) and MP seats (Lok Sabha). See what could happen to your seats across thousands of rule-following maps. Not a prediction.">
+<meta property="og:title" content="Seats 2026: what 50% more seats could look like">
+<meta property="og:description" content="Every state is set to get 50% more MLA seats (state Assembly) and MP seats (Lok Sabha). See what could happen to your seats across thousands of rule-following maps. Not a prediction.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://paramrajpura.github.io/Pariseeman2026/">
+<meta property="og:image" content="https://paramrajpura.github.io/Pariseeman2026/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://paramrajpura.github.io/Pariseeman2026/og-card.png">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="style.css?v=17">
+<link rel="stylesheet" href="scorecard.css?v=3">
+</head>
+<body class="home">
+<div id="peg" class="peg" hidden></div>
+<nav class="nav wrap"></nav>
+
+<header class="top hero">
+  <div class="wrap">
+    <p class="kicker" id="kicker">Delimitation 2026</p>
+    <h1 id="h1"></h1>
+    <p class="lede" id="lede"></p>
+    <div class="search big">
+      <input id="q" type="search" autocomplete="off" placeholder="Type a place name" aria-label="Search a village, town or ward">
+      <ul id="results" role="listbox" hidden></ul>
+    </div>
+    <p class="tryline"><span id="tryline"></span>
+      <a class="vid" href="videos/seats2026_voter.mp4" data-vid="voter" hidden>▶ Watch a 1-minute demo</a></p>
+  </div>
+</header>
+
+<main>
+<section id="seat" class="wrap" data-for="voter rep press">
+  <div class="maptools">
+    <div class="toggle" role="tablist" id="lvl">
+      <button class="on" data-level="ac" role="tab">MLA seats</button>
+      <button data-level="pc" role="tab">MP seats (Lok Sabha)</button>
+    </div>
+    <label class="chk"><input type="checkbox" id="show08"> <span id="show08lbl">Show today's seats</span></label>
+    <button id="reset" class="linkbtn" hidden>← Back to the state map</button>
+  </div>
+  <div class="seat-grid">
+    <div class="mapbox"><div id="map1" class="map"></div><div class="wm">Illustration · not a prediction</div>
+      <div class="legend" id="legend1" hidden>
+        <b>Shares your 2026 MLA seat…</b>
+        <span><i style="background:#1d4ed8"></i>almost always (in 90%+ of maps)</span>
+        <span><i style="background:#60a5fa"></i>often (50–90%)</span>
+        <span><i style="background:#bfdbfe"></i>sometimes (20–50%)</span>
+        <span><i style="background:transparent;border:1px solid #94a3b8"></i>rarely (under 20%)</span>
+      </div>
+    </div>
+    <aside id="card" class="card"></aside>
+    <div class="mapnotes">
+  <p class="disclaim" id="disclaim"></p>
+  <details class="howto" id="howto"><summary>How to read this map</summary>
+    <ul>
+      <li><b>Coloured shapes:</b> the MLA seats (or MP seats) of one typical 2026 map, the one closest to the middle of all our maps on every measure. Colours only tell neighbouring seats apart.</li>
+      <li><b>Pick a place:</b> search above, or click the map. The colours then change to blue: the shade shows in what share of all our maps each village or town is in the same 2026 MLA seat as your place.
+        <b>Dark blue</b> = almost always (90% or more of the maps), <b>mid blue</b> = often (50–90%), <b>light blue</b> = sometimes (20–50%), <b>no colour</b> = rarely or never.</li>
+      <li><b>The pieces:</b> each shape is one census village or town, with its 2011 population. Large towns have no village lines inside them,
+        so we cut them into smaller pieces: census wards where we have them, otherwise 1 km squares whose population is estimated from buildings.</li>
+      <li><b>Lines:</b> thick black lines are district borders; "Show today's seats" adds the seats in force today as dashed lines. <b>Grey hatching</b> is land with no census village (forest, river, wasteland), so no one is counted there.</li>
+      <li><b>Moving around:</b> drag to move; scroll, pinch or use + and − to zoom.</li>
+    </ul>
+  </details>
+    </div>
+  </div>
+</section>
+
+<div class="chooser wrap" id="chooser" role="tablist" aria-label="More views">
+  <span class="chooseq">More views:</span>
+  <button data-view="rep" role="tab">For MLAs and MPs: the seat you represent</button>
+  <a class="vid" href="videos/seats2026_rep.mp4" data-vid="rep" hidden>▶ video</a>
+  <button data-view="press" role="tab">For press and researchers: state and district numbers</button>
+  <a class="vid" href="videos/seats2026_press.mp4" data-vid="press" hidden>▶ video</a>
+</div>
+<section id="rep" class="wrap" data-for="rep" hidden>
+  <h2>The seat you represent, today vs 2026</h2>
+  <p class="sub">Pick your seat on today's map. We show where its people go in the 2026 maps.</p>
+  <div class="toggle reptg" role="tablist">
+    <button class="on" data-k="ac" role="tab">MLA seat (state Assembly)</button>
+    <button data-k="pc" role="tab">MP seat (Lok Sabha)</button>
+  </div>
+  <p><select id="repsel" aria-label="Pick a seat"></select></p>
+  <div id="repout" class="card repcard"><p class="muted">Pick a seat.</p></div>
+  <p><button class="share" id="repprint">Print this brief</button></p>
+</section>
+
+<section id="state" class="wrap" data-for="rep press" hidden>
+  <h2 id="stateh">The state, today vs 2026</h2>
+  <p class="sub"><span id="swipesub">Drag the handle. Left: today's map.</span> Right: one typical 2026 map from the ensemble
+    (the plan closest to the middle on every measure). Shaded: reserved for SC (orange) or ST (green). Click a seat for details.</p>
+  <div class="toggle" role="tablist">
+    <button class="on" data-level="ac" role="tab" id="tg-ac">MLA seats</button>
+    <button data-level="pc" role="tab" id="tg-pc">MP seats (Lok Sabha)</button>
+  </div>
+  <p class="maplegend"><span><i style="background:#86efac"></i>ST</span><span><i style="background:#fdba74"></i>SC</span><span><i style="background:#e9edf2"></i>General</span>
+    <span><i class="hatch"></i>No villages (forest, river): no population, so no seat is drawn here on our map</span></p>
+  <div class="mapbox swipe" id="swipe">
+    <div id="mapL" class="map"></div><div id="mapR" class="map"></div>
+    <div class="handle" id="handle" aria-label="Drag to compare" role="slider" tabindex="0"><span id="handlelbl">today ⟷ 2026</span></div>
+    <div class="wm">Illustration · not a prediction</div>
+  </div>
+
+  <h3 id="dtableh">MLA seats by district</h3>
+  <p class="sub" id="dtablesub">Seats follow population, so +50% statewide is not +50% everywhere. Districts as they are today.</p>
+  <div class="tablewrap"><table id="dtable"></table></div>
+  <div id="distitems"></div>
+</section>
+
+<section id="method" class="wrap">
+  <div class="top3" id="top3"></div>
+  <h2>How this was made</h2>
+  <div class="cols" data-for="rep press">
+    <div>
+      <h3>The rules we followed</h3>
+      <ul id="rules"></ul>
+    </div>
+    <div>
+      <h3>What the numbers mean</h3>
+      <ul>
+        <li>We drew <b id="nplans">thousands of</b> statewide maps with a standard redistricting algorithm (ReCom, via GerryChain) and checked that independent runs agree.</li>
+        <li>"Shares a seat with X in 62% of maps" means: in 62% of rule-following maps, you and X are in the same constituency.</li>
+        <li id="citynote">City interiors are estimated, so city results are less certain.</li>
+        <li id="oldmapnote">Today's seat for each place is read off a digitised map and may be off near boundaries.</li>
+        <li>We use no voting or party data.</li>
+      </ul>
+    </div>
+  </div>
+  <details class="faq"><summary>Is this the new map?</summary><p>No. The Delimitation Commission will draw it, and will publish a draft for public objections. This site shows the range of maps the rules allow so that the draft can be compared against it.</p></details>
+  <details class="faq"><summary>Why Census 2011?</summary><p>The bill uses "the latest census figures published" when the Act commences. Today that is 2011. If Census 2027 figures are published first, everything here changes.</p></details>
+  <details class="faq"><summary>Why does my district gain more (or less) than 50%?</summary><p id="faqgrow">Seats are shared out by 2011 population. Districts that grew faster than the state since the last redraw gain more than half again; slower-growing ones gain less.</p></details>
+  <details class="faq"><summary>Who made this, and who pays for it?</summary><p id="who">An independent research project. No party, candidate or government funds it.</p></details>
+  <p class="sources" id="sources"></p>
+  <p class="links" id="links"></p>
+</section>
+</main>
+
+<footer class="wrap foot"><span id="gen"></span></footer>
+
+<div id="vidbox" class="vidbox" hidden role="dialog" aria-label="Overview video">
+  <div class="vidin"><video id="vidplayer" controls playsinline preload="none"></video>
+    <p class="muted">A short walk through this view, using Gujarat as the example. Captions only, no sound.</p>
+    <button id="vidclose">Close</button></div>
+</div>
+<div id="sharebox" class="sharebox" hidden>
+  <div class="sharein">
+    <canvas id="cardcanvas" width="1200" height="630"></canvas>
+    <div class="sharebtns">
+      <button id="sh-native">Share</button>
+      <a id="sh-wa" target="_blank" rel="noopener">WhatsApp</a>
+      <a id="sh-dl" download="my-seat-2026.png">Download image</a>
+      <button id="sh-close">Close</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="common.js?v=10"></script>
+<script src="app.js?v=19"></script>
+</body>
+</html>

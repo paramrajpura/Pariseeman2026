@@ -1,0 +1,1261 @@
+{
+ "as_of": "2026-12-04",
+ "generated": "2026-12-10",
+ "states": {
+  "assam": [
+   {
+    "id": "assam-seat-size",
+    "kind": "assumption",
+    "rank": 0,
+    "title": "Seat size: one statewide average or density categories",
+    "text": "Article 170 asks for the population per MLA seat to be, so far as practicable, the same across the state. The 2023 Assam delimitation applied this within three groups of districts sorted by population density, each with its own average seat size, so less densely populated districts have smaller MLA seats. We use one statewide average for every MLA seat. This is the main reason our district seat counts differ from the 2023 map.",
+    "status": "Our assumption",
+    "refs": [
+     "D-041",
+     "Art. 170(2)"
+    ],
+    "show": [
+     "top3",
+     "seat",
+     "district",
+     "u2",
+     "method",
+     "mp",
+     "u12"
+    ],
+    "expert": {
+     "q": "How should 'so far as practicable' in Article 170 be applied in Assam: one statewide average MLA seat size, or density categories as in 2023?",
+     "who": "Constitutional lawyers; former Commission staff",
+     "meanwhile": "Equal population statewide (±10% of the district average)."
+    }
+   },
+   {
+    "id": "census-year",
+    "kind": "risk",
+    "rank": 10,
+    "title": "Census year",
+    "text": "Built on Census 2011, the latest census the bill can use today. If 2027 census figures for delimitation (SC/ST and village counts) were published before the law takes effect, the basis would move to 2027. This is unlikely before 2028.",
+    "status": "Watching",
+    "refs": [
+     "D-001",
+     "D-024"
+    ],
+    "show": [
+     "top3",
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "law-not-final",
+    "kind": "risk",
+    "rank": 11,
+    "title": "Law not final",
+    "text": "Parliament passed the bills: Lok Sabha on 1 Dec 2026 (363–166), Rajya Sabha on 3 Dec 2026 (177–65). The constitutional amendment needs ratification by half the state assemblies (14); 5 had ratified by 7 Dec 2026 (Andhra Pradesh, Assam, Bihar, Madhya Pradesh, Manipur), and Gujarat ratified on 10 Dec 2026. Then it needs the President's assent.",
+    "status": "Watching",
+    "refs": [
+     "D-024"
+    ],
+    "show": [
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "commission-rules",
+    "kind": "risk",
+    "rank": 12,
+    "title": "Commission's own rules",
+    "text": "The Commission will set its own working rules. We follow the 2008 Commission's practice where the new law is silent.",
+    "status": "Our assumption",
+    "refs": [
+     "D-002",
+     "D-003",
+     "D-030"
+    ],
+    "show": [
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "freeze-date",
+    "kind": "risk",
+    "rank": 13,
+    "title": "Freeze date for districts and talukas",
+    "text": "We use today's 35 districts and current revenue circles. Units created after the Commission's freeze date would not count; units created before it that we missed would.",
+    "status": "Our assumption",
+    "refs": [
+     "D-033",
+     "D-040",
+     "D-053"
+    ],
+    "show": [
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "communities-measured",
+    "kind": "method",
+    "rank": 14,
+    "title": "Which communities we measure",
+    "text": "We compare the share of Scheduled Castes and Scheduled Tribes in each seat, today and in the maps, from village-level Census 2011 figures. We use no other population groups and no voting data. A seat that is unusual compared with rule-following maps is a reason to ask for an explanation, not evidence of intent.",
+    "status": "Method",
+    "refs": [
+     "D-050"
+    ],
+    "show": [
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "women-reservation",
+    "kind": "risk",
+    "rank": 14,
+    "title": "Women's reservation",
+    "text": "One third of seats will be reserved for women, rotated by the Commission. We do not show which seats yet: the rotation rules are not out.",
+    "status": "Watching",
+    "refs": [
+     "D-024"
+    ],
+    "show": [
+     "u2",
+     "seat"
+    ]
+   },
+   {
+    "id": "taluka-strictness",
+    "kind": "risk",
+    "rank": 15,
+    "title": "How strictly talukas are kept whole",
+    "text": "If the Commission keeps talukas whole much more strictly than in 2008, real seats would follow taluka lines more closely than our maps, and seat boundaries would differ.",
+    "status": "Our assumption",
+    "refs": [
+     "D-037"
+    ],
+    "show": [
+     "u2"
+    ]
+   },
+   {
+    "id": "supreme-court-assam",
+    "kind": "risk",
+    "rank": 16,
+    "title": "Court challenge to the 2023 map",
+    "text": "Petitions about Assam's 2023 delimitation have been filed in the Supreme Court. We compare with the 2023 map because it is the map in force today.",
+    "status": "Watching",
+    "refs": [
+     "D-043"
+    ],
+    "show": [
+     "u2"
+    ]
+   },
+   {
+    "id": "assam-criteria-resolution",
+    "kind": "risk",
+    "rank": 16.5,
+    "title": "Assam's view on delimitation criteria",
+    "text": "The Chief Minister has said a resolution on delimitation criteria, including the representation of indigenous people, will be moved in the next budget session of the Assembly (PTI, 7 Dec 2026). The Commission decides the criteria; our maps follow the law and the 2023 practice until it publishes its own.",
+    "status": "Watching",
+    "refs": [
+     "D-042",
+     "D-043"
+    ],
+    "show": [
+     "u2"
+    ]
+   },
+   {
+    "id": "population-band",
+    "kind": "assumption",
+    "rank": 20,
+    "title": "Population band",
+    "text": "Each MLA seat is kept within ±10% of its district's average. The law sets no number; 10% is the 2008 Commission's practice.",
+    "status": "Our assumption",
+    "refs": [
+     "D-003",
+     "D-041"
+    ],
+    "show": [
+     "top3",
+     "marker",
+     "u2",
+     "u12"
+    ],
+    "expert": {
+     "q": "The law gives no tolerance. Is ±10% of the district average (2008 practice) the right band, and should it be measured against the district or the state average?",
+     "who": "Former Commission staff; election-law scholars",
+     "meanwhile": "±10% of the district average, as in 2008."
+    }
+   },
+   {
+    "id": "district-seats",
+    "kind": "assumption",
+    "rank": 21,
+    "title": "MLA seats per district",
+    "text": "District seat counts follow population, rounded by the largest-remainder method, minimum 1.",
+    "status": "Our assumption",
+    "refs": [
+     "D-004"
+    ],
+    "show": [
+     "district",
+     "u2"
+    ]
+   },
+   {
+    "id": "inside-districts",
+    "kind": "assumption",
+    "rank": 22,
+    "title": "MLA seats stay inside districts",
+    "text": "MLA seats do not cross district lines.",
+    "status": "Our assumption (2008 practice)",
+    "refs": [
+     "D-002"
+    ],
+    "show": [
+     "top3",
+     "u2"
+    ]
+   },
+   {
+    "id": "assam-district-lines",
+    "kind": "assumption",
+    "rank": 23,
+    "title": "Which district lines (Assam)",
+    "text": "We keep MLA seats inside today's 35 districts, the units a Commission would use today. Assam had 31 districts when the 2023 delimitation was carried out and 27 at the 2011 census. A comparison run using the 2011 districts will show how much the choice matters.",
+    "status": "Our assumption",
+    "refs": [
+     "D-040"
+    ],
+    "show": [
+     "district",
+     "u2",
+     "method",
+     "u12"
+    ],
+    "expert": {
+     "q": "Should Assam be drawn on today's 35 districts or on the 31 frozen for 2023 (or the 27 of the 2011 census)?",
+     "who": "Former Commission staff; Assam administration",
+     "meanwhile": "Today's 35 districts; 2011 run kept for comparison."
+    }
+   },
+   {
+    "id": "assam-small-districts",
+    "kind": "assumption",
+    "rank": 23.5,
+    "title": "Small districts make uneven seats",
+    "text": "Seats stay inside districts, and some of Assam's newest districts are small. Bajali has people for about 1.4 seats but gets 1, so its seat is about 43% bigger than the state average; Dima Hasao's two seats are about 35% smaller, as the Constitution requires. Past maps were similar: on the same 2011 counts, 24 of the 2023 map's 126 seats are more than 30% from the average. A Commission could instead share a seat between Bajali and Barpeta.",
+    "status": "Our assumption",
+    "refs": [
+     "D-040",
+     "D-002",
+     "D-004",
+     "D-042"
+    ],
+    "show": [
+     "district",
+     "seat",
+     "u2",
+     "u12"
+    ],
+    "expert": {
+     "q": "A very small district (Bajali) gets one MLA seat 43% above the state average. Should a small district share seats with a neighbour for seat counting? (In 2023 Bajali was part of Barpeta district.)",
+     "who": "Former Commission staff; people from Bajali",
+     "meanwhile": "Accepted: Bajali keeps its own seat."
+    }
+   },
+   {
+    "id": "talukas-whole",
+    "kind": "assumption",
+    "rank": 24,
+    "title": "Talukas kept whole where possible",
+    "text": "The law asks the Commission to respect administrative units. Our maps prefer to cut along revenue-circle lines, with the same strength we tuned on Gujarat's 2008 map, kept the same in every state. Our maps split 75% of circles; the 2023 map split 89% of today's circles. Keeping circles whole never costs population equality: every map stays inside the population band.",
+    "status": "Our assumption (strength tuned to 2008, same in every state)",
+    "refs": [
+     "D-037",
+     "D-046"
+    ],
+    "show": [
+     "seat",
+     "district",
+     "u2",
+     "u12"
+    ],
+    "expert": {
+     "q": "How strongly should seats follow taluka / revenue-circle lines? The 2023 Assam map split 89% of today's circles, our maps 75%.",
+     "who": "Former Commission staff; district administrations",
+     "meanwhile": "Gujarat's 2008 strength, the same in every state."
+    }
+   },
+   {
+    "id": "reserved-seats",
+    "kind": "assumption",
+    "rank": 25,
+    "title": "SC and ST seats",
+    "text": "SC seats are first shared among districts by SC population, then go to the seats with the highest SC share in each district. ST seats go to the highest-ST-share seats statewide.",
+    "status": "Our assumption (2008 method)",
+    "refs": [
+     "D-030",
+     "D-007"
+    ],
+    "show": [
+     "seat",
+     "marker",
+     "u2",
+     "mp"
+    ]
+   },
+   {
+    "id": "assam-tribal-areas",
+    "kind": "assumption",
+    "rank": 26,
+    "title": "Tribal autonomous areas",
+    "text": "The Constitution keeps the seats of Karbi Anglong and Dima Hasao inside those areas, gives them at least their population share, and lets only their tribal residents stand. Our maps follow this, so Dima Hasao gets 2 seats instead of 1. Bodoland's seats also stay inside it, and it keeps the same number of tribal seats it had before 2003 (6), as the Election Commission did in 2023, even though it now has 20 seats instead of 15.",
+    "status": "Set by law",
+    "refs": [
+     "D-042",
+     "D-047",
+     "Art. 332"
+    ],
+    "show": [
+     "seat",
+     "district",
+     "u2",
+     "mp",
+     "u12"
+    ],
+    "expert": {
+     "q": "Art. 332(6) says the tribal/non-tribal representation of Bodoland's pre-2003 seats \"shall be maintained\". Does that mean the same number of tribal seats (6, as the Commission read it in 2023) or the same share?",
+     "who": "Constitutional lawyers; Bodoland Territorial Council",
+     "meanwhile": "Same number (6 of 20), as in 2023."
+    }
+   },
+   {
+    "id": "lok-sabha",
+    "kind": "assumption",
+    "rank": 27,
+    "title": "MP seats (Lok Sabha)",
+    "text": "Each MP seat (Lok Sabha) is made of whole MLA seats, and seats are equal in population (within 10%), so the number of MLA seats in each can vary, as in 2023 (6 to 11). The hill areas (Karbi Anglong, West Karbi Anglong, Dima Hasao) form one tribal seat of their own 8 MLA seats, as Diphu does today; it has 21% fewer people than average, which the Constitution's tribal seat rule requires. That seat cuts the Barak valley off from the rest of Assam, so the valley gets its own MP seats (Lok Sabha). Shared the same way as district seats, it gets 2, each about 22% above average: Barak voters are under-represented (see 'Barak valley'). District preference uses Gujarat's setting in every state.",
+    "status": "Set by law (whole ACs, hill seat); equal-population rule: Our assumption",
+    "refs": [
+     "D-008",
+     "D-034",
+     "D-044",
+     "D-045",
+     "D-048",
+     "D-053"
+    ],
+    "show": [
+     "mp",
+     "u2",
+     "u12"
+    ],
+    "expert": {
+     "q": "The hill areas' MP seat (Lok Sabha) (21% below average) cuts the Barak valley off, so its 2 seats are 22% above average. Is that the right trade, or should the hill seat take in a plains MLA seat, or Barak get 3 seats?",
+     "who": "Constitutional lawyers; former Commission staff; people from the Barak valley and the hill districts",
+     "meanwhile": "Hill seat on its own; Barak 2 seats (largest remainder); seat sizes vary."
+    }
+   },
+   {
+    "id": "assam-barak",
+    "kind": "assumption",
+    "rank": 27.5,
+    "title": "Barak valley: equal seats or whole districts",
+    "text": "The Barak valley's 2 MP seats (Lok Sabha) can be made exactly equal only by cutting Cachar district. We keep districts whole instead, as the 2023 map did: Cachar alone (17% above the state average) and Hailakandi with Sribhumi (27% above). Equal seats would be about 22% above each, but would move part of Cachar in with the other two districts and change who votes together.",
+    "status": "Our assumption (trade-off; expert input wanted)",
+    "refs": [
+     "D-048"
+    ],
+    "show": [
+     "seat",
+     "district",
+     "mp",
+     "u2",
+     "u12"
+    ],
+    "expert": {
+     "q": "Barak's 2 MP seats (Lok Sabha): keep districts whole (Cachar +17%, Hailakandi with Sribhumi +27%, as in 2023), or make them equal (about +22% each) by splitting Cachar? Where should equal population give way to whole districts?",
+     "who": "Constitutional lawyers; former Commission staff; people from Cachar, Hailakandi and Sribhumi",
+     "meanwhile": "Whole districts allowed (±5% of Barak's average) and preferred by the district setting used in every state."
+    }
+   },
+   {
+    "id": "comparison-map",
+    "kind": "assumption",
+    "rank": 28,
+    "title": "What we compare against",
+    "text": "We compare with the 2023 map, the one in force today (Assam was not redrawn in 2008).",
+    "status": "Method",
+    "refs": [
+     "D-028",
+     "D-043",
+     "D-053"
+    ],
+    "show": [
+     "seat",
+     "u2"
+    ]
+   },
+   {
+    "id": "many-maps",
+    "kind": "method",
+    "rank": 29,
+    "title": "Not one map but many",
+    "text": "We show the range of maps the rules allow (thousands of legal plans), not one answer.",
+    "status": "Method",
+    "refs": [
+     "D-026",
+     "D-029"
+    ],
+    "show": [
+     "top3",
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "sampler-check",
+    "kind": "method",
+    "rank": 30,
+    "title": "Checked with a second sampling method",
+    "text": "The maps are drawn with ReCom, a standard method for sampling rule-following maps. We checked it against reversible ReCom, a slower variant whose target is known exactly, in four Gujarat districts (Dahod, Rajkot, Vadodara, Ahmedabad). The odds agreed to within the random variation between runs. Our modelling choices, such as keeping talukas whole, change the odds far more than the choice of sampler.",
+    "status": "Method",
+    "refs": [
+     "D-052"
+    ],
+    "show": [
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "old-population",
+    "kind": "limitation",
+    "rank": 43,
+    "title": "Old population",
+    "text": "The law uses 2011 population. Today's populations differ, especially in fast-growing cities.",
+    "status": "Set by law; sensitivity planned",
+    "refs": [
+     "D-031"
+    ],
+    "show": [
+     "u2"
+    ]
+   },
+   {
+    "id": "assam-unmapped-villages",
+    "kind": "limitation",
+    "rank": 44,
+    "title": "Villages without a map",
+    "text": "About 177,000 people (0.6%), mostly in forest villages and tea estates, live in villages that have no digital boundary. We place them in their revenue circle, not their exact village, so a seat line near them may be slightly off.",
+    "status": "Known limitation",
+    "refs": [
+     "D-039"
+    ],
+    "show": [
+     "u2"
+    ]
+   },
+   {
+    "id": "assam-town-interiors",
+    "kind": "limitation",
+    "rank": 45,
+    "title": "Inside cities (Assam)",
+    "text": "Guwahati and Silchar are spread from building data. Inside Nagaon, Tinsukia, Dibrugarh and Jorhat no building data exists, so population inside the town is spread by area.",
+    "status": "Known limitation",
+    "refs": [
+     "D-020",
+     "D-038"
+    ],
+    "show": [
+     "seat",
+     "marker",
+     "u2"
+    ]
+   },
+   {
+    "id": "assam-crosswalk",
+    "kind": "limitation",
+    "rank": 45.5,
+    "title": "Placing villages in today's districts",
+    "text": "Most villages are placed in today's districts and revenue circles by their official village code. About 2% of people live in villages without a usable code; they are placed with their nearest coded neighbour.",
+    "status": "Known limitation",
+    "refs": [
+     "D-040"
+    ],
+    "show": [
+     "u2"
+    ]
+   },
+   {
+    "id": "assam-2023-map-source",
+    "kind": "limitation",
+    "rank": 46,
+    "title": "2023 map shapes",
+    "text": "No official digital map of the 2023 seats exists. We use the Election Commission's results-portal shapes, repaired where they were broken.",
+    "status": "Known limitation",
+    "refs": [
+     "D-043"
+    ],
+    "show": [
+     "u2",
+     "marker"
+    ]
+   },
+   {
+    "id": "assam-btr-area",
+    "kind": "limitation",
+    "rank": 47,
+    "title": "Bodoland's edge",
+    "text": "Bodoland's notified area does not follow district lines exactly; we use its five districts.",
+    "status": "Known limitation",
+    "refs": [
+     "D-042"
+    ],
+    "show": [
+     "u2"
+    ]
+   }
+  ],
+  "bihar": [
+   {
+    "id": "census-year",
+    "kind": "risk",
+    "rank": 10,
+    "title": "Census year",
+    "text": "Built on Census 2011, the latest census the bill can use today. If 2027 census figures for delimitation (SC/ST and village counts) were published before the law takes effect, the basis would move to 2027. This is unlikely before 2028.",
+    "status": "Watching",
+    "refs": [
+     "D-001",
+     "D-024"
+    ],
+    "show": [
+     "top3",
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "law-not-final",
+    "kind": "risk",
+    "rank": 11,
+    "title": "Law not final",
+    "text": "Parliament passed the bills: Lok Sabha on 1 Dec 2026 (363–166), Rajya Sabha on 3 Dec 2026 (177–65). The constitutional amendment needs ratification by half the state assemblies (14); 5 had ratified by 7 Dec 2026 (Andhra Pradesh, Assam, Bihar, Madhya Pradesh, Manipur), and Gujarat ratified on 10 Dec 2026. Then it needs the President's assent.",
+    "status": "Watching",
+    "refs": [
+     "D-024"
+    ],
+    "show": [
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "commission-rules",
+    "kind": "risk",
+    "rank": 12,
+    "title": "Commission's own rules",
+    "text": "The Commission will set its own working rules. We follow the 2008 Commission's practice where the new law is silent.",
+    "status": "Our assumption",
+    "refs": [
+     "D-002",
+     "D-003",
+     "D-030"
+    ],
+    "show": [
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "freeze-date",
+    "kind": "risk",
+    "rank": 13,
+    "title": "Freeze date for districts and talukas",
+    "text": "We use Bihar's 38 districts (unchanged since 2011) and current blocks. Blocks created after the Commission's freeze date would not count; blocks created before it that we missed would.",
+    "status": "Our assumption",
+    "refs": [
+     "D-033",
+     "D-040",
+     "D-053"
+    ],
+    "show": [
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "communities-measured",
+    "kind": "method",
+    "rank": 14,
+    "title": "Which communities we measure",
+    "text": "We compare the share of Scheduled Castes and Scheduled Tribes in each seat, today and in the maps, from village-level Census 2011 figures. We use no other population groups and no voting data. A seat that is unusual compared with rule-following maps is a reason to ask for an explanation, not evidence of intent.",
+    "status": "Method",
+    "refs": [
+     "D-050"
+    ],
+    "show": [
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "women-reservation",
+    "kind": "risk",
+    "rank": 14,
+    "title": "Women's reservation",
+    "text": "One third of seats will be reserved for women, rotated by the Commission. We do not show which seats yet: the rotation rules are not out.",
+    "status": "Watching",
+    "refs": [
+     "D-024"
+    ],
+    "show": [
+     "u2",
+     "seat"
+    ]
+   },
+   {
+    "id": "taluka-strictness",
+    "kind": "risk",
+    "rank": 15,
+    "title": "How strictly talukas are kept whole",
+    "text": "If the Commission keeps talukas whole much more strictly than in 2008, real seats would follow taluka lines more closely than our maps, and seat boundaries would differ.",
+    "status": "Our assumption",
+    "refs": [
+     "D-037"
+    ],
+    "show": [
+     "u2"
+    ]
+   },
+   {
+    "id": "population-band",
+    "kind": "assumption",
+    "rank": 20,
+    "title": "Population band",
+    "text": "Each MLA seat is kept within ±10% of its district's average. The law sets no number; 10% is the 2008 Commission's practice.",
+    "status": "Our assumption",
+    "refs": [
+     "D-003",
+     "D-041"
+    ],
+    "show": [
+     "top3",
+     "marker",
+     "u2",
+     "u12"
+    ],
+    "expert": {
+     "q": "The law gives no tolerance. Is ±10% of the district average (2008 practice) the right band, and should it be measured against the district or the state average?",
+     "who": "Former Commission staff; election-law scholars",
+     "meanwhile": "±10% of the district average, as in 2008."
+    }
+   },
+   {
+    "id": "district-seats",
+    "kind": "assumption",
+    "rank": 21,
+    "title": "MLA seats per district",
+    "text": "District seat counts follow population, rounded by the largest-remainder method, minimum 1.",
+    "status": "Our assumption",
+    "refs": [
+     "D-004"
+    ],
+    "show": [
+     "district",
+     "u2"
+    ]
+   },
+   {
+    "id": "bihar-seat-count",
+    "kind": "assumption",
+    "rank": 21.5,
+    "title": "365 MLA seats (half-seat rounding)",
+    "text": "The law adds half again to every state's seats. For Bihar that is 243 × 1.5 = 364.5 MLA seats, and the law gives no rounding rule. We use 365, rounding the half up. MP seats (Lok Sabha) go from 40 to 60 exactly.",
+    "status": "Our assumption",
+    "refs": [
+     "D-053",
+     "D-024"
+    ],
+    "show": [
+     "district",
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "inside-districts",
+    "kind": "assumption",
+    "rank": 22,
+    "title": "MLA seats stay inside districts",
+    "text": "MLA seats do not cross district lines.",
+    "status": "Our assumption (2008 practice)",
+    "refs": [
+     "D-002"
+    ],
+    "show": [
+     "top3",
+     "u2"
+    ]
+   },
+   {
+    "id": "bihar-small-districts",
+    "kind": "assumption",
+    "rank": 23.5,
+    "title": "Small districts make uneven seats",
+    "text": "Seats stay inside districts, so a district's MLA seats follow its rounded seat count. Arwal has people for about 2.5 seats and gets 2, so its seats are about 23% bigger than the state average; Lakhisarai (17%) and Sheohar (15%) are similar. Today's map is also uneven: Sheohar district is one MLA seat with about 53% more people than the average (2011 counts).",
+    "status": "Our assumption",
+    "refs": [
+     "D-053",
+     "D-002",
+     "D-004"
+    ],
+    "show": [
+     "district",
+     "seat",
+     "u2"
+    ]
+   },
+   {
+    "id": "talukas-whole",
+    "kind": "assumption",
+    "rank": 24,
+    "title": "Talukas kept whole where possible",
+    "text": "The law asks the Commission to respect administrative units. Our maps prefer to cut along block lines, with the same strength we tuned on Gujarat's 2008 map, kept the same in every state. Our typical map splits 73% of Bihar's blocks; the 2008 map splits 75% of today's blocks.",
+    "status": "Our assumption (strength tuned to 2008, same in every state)",
+    "refs": [
+     "D-037",
+     "D-046"
+    ],
+    "show": [
+     "seat",
+     "district",
+     "u2",
+     "u12"
+    ],
+    "expert": {
+     "q": "How strongly should seats follow taluka / revenue-circle lines? The 2023 Assam map split 89% of today's circles, our maps 75%.",
+     "who": "Former Commission staff; district administrations",
+     "meanwhile": "Gujarat's 2008 strength, the same in every state."
+    }
+   },
+   {
+    "id": "reserved-seats",
+    "kind": "assumption",
+    "rank": 25,
+    "title": "SC and ST seats",
+    "text": "SC seats are first shared among districts by SC population, then go to the seats with the highest SC share in each district. ST seats go to the highest-ST-share seats statewide.",
+    "status": "Our assumption (2008 method)",
+    "refs": [
+     "D-030",
+     "D-007"
+    ],
+    "show": [
+     "seat",
+     "marker",
+     "u2",
+     "mp"
+    ]
+   },
+   {
+    "id": "lok-sabha",
+    "kind": "assumption",
+    "rank": 27,
+    "title": "MP seats (Lok Sabha)",
+    "text": "Each MP seat (Lok Sabha) is made of whole MLA seats, and seats are equal in population (within 10%), so the number of MLA seats in each can vary (mostly 6; 5 to 7 in our maps). Using the district setting tuned on Gujarat, 53% of our MP seats cross a district line, against 52.5% (21 of 40) in the 2008 map.",
+    "status": "Set by law (whole ACs, hill seat); equal-population rule: Our assumption",
+    "refs": [
+     "D-008",
+     "D-034",
+     "D-044",
+     "D-045",
+     "D-048",
+     "D-053"
+    ],
+    "show": [
+     "mp",
+     "u2",
+     "u12"
+    ],
+    "expert": {
+     "q": "",
+     "who": "Constitutional lawyers; former Commission staff; people from the Barak valley and the hill districts",
+     "meanwhile": ""
+    }
+   },
+   {
+    "id": "comparison-map",
+    "kind": "assumption",
+    "rank": 28,
+    "title": "What we compare against",
+    "text": "We compare with the 2008 map, the one in force today.",
+    "status": "Method",
+    "refs": [
+     "D-028",
+     "D-043",
+     "D-053"
+    ],
+    "show": [
+     "seat",
+     "u2"
+    ]
+   },
+   {
+    "id": "many-maps",
+    "kind": "method",
+    "rank": 29,
+    "title": "Not one map but many",
+    "text": "We show the range of maps the rules allow (thousands of legal plans), not one answer.",
+    "status": "Method",
+    "refs": [
+     "D-026",
+     "D-029"
+    ],
+    "show": [
+     "top3",
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "sampler-check",
+    "kind": "method",
+    "rank": 30,
+    "title": "Checked with a second sampling method",
+    "text": "The maps are drawn with ReCom, a standard method for sampling rule-following maps. We checked it against reversible ReCom, a slower variant whose target is known exactly, in four Gujarat districts (Dahod, Rajkot, Vadodara, Ahmedabad). The odds agreed to within the random variation between runs. Our modelling choices, such as keeping talukas whole, change the odds far more than the choice of sampler.",
+    "status": "Method",
+    "refs": [
+     "D-052"
+    ],
+    "show": [
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "old-population",
+    "kind": "limitation",
+    "rank": 43,
+    "title": "Old population",
+    "text": "The law uses 2011 population. Today's populations differ, especially in fast-growing cities.",
+    "status": "Set by law; sensitivity planned",
+    "refs": [
+     "D-031"
+    ],
+    "show": [
+     "u2"
+    ]
+   },
+   {
+    "id": "bihar-town-interiors",
+    "kind": "limitation",
+    "rank": 45,
+    "title": "Inside towns (Bihar)",
+    "text": "Patna and 15 other large towns are split into small areas whose population is spread from building footprints. Results inside these towns are approximate.",
+    "status": "Known limitation",
+    "refs": [
+     "D-020",
+     "D-053"
+    ],
+    "show": [
+     "seat",
+     "marker",
+     "u2"
+    ]
+   },
+   {
+    "id": "bihar-crosswalk",
+    "kind": "limitation",
+    "rank": 45.5,
+    "title": "Placing villages in today's blocks",
+    "text": "Villages are placed in today's districts and blocks by their official village code. Where the code points to another district than the census, we follow the census (2 villages). About 0.4% of people live in villages without a usable code; they are placed with their nearest coded neighbour.",
+    "status": "Known limitation",
+    "refs": [
+     "D-053"
+    ],
+    "show": [
+     "u2"
+    ]
+   },
+   {
+    "id": "bihar-2008-map-source",
+    "kind": "limitation",
+    "rank": 46.5,
+    "title": "2008 map shapes (Bihar)",
+    "text": "Today's MLA seats come from the government's constituency map layer (LGD/Bharatmaps). We checked each seat's number, name, SC/ST status and MP seat against two other sources. A widely used digitised 2008 map (Susewind 2014) places several Bihar seats in the wrong spot, so we do not use it for Bihar.",
+    "status": "Known limitation",
+    "refs": [
+     "D-053"
+    ],
+    "show": [
+     "u2",
+     "marker"
+    ]
+   }
+  ],
+  "gujarat": [
+   {
+    "id": "census-year",
+    "kind": "risk",
+    "rank": 10,
+    "title": "Census year",
+    "text": "Built on Census 2011, the latest census the bill can use today. If 2027 census figures for delimitation (SC/ST and village counts) were published before the law takes effect, the basis would move to 2027. This is unlikely before 2028.",
+    "status": "Watching",
+    "refs": [
+     "D-001",
+     "D-024"
+    ],
+    "show": [
+     "top3",
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "law-not-final",
+    "kind": "risk",
+    "rank": 11,
+    "title": "Law not final",
+    "text": "Parliament passed the bills: Lok Sabha on 1 Dec 2026 (363–166), Rajya Sabha on 3 Dec 2026 (177–65). The constitutional amendment needs ratification by half the state assemblies (14); 5 had ratified by 7 Dec 2026 (Andhra Pradesh, Assam, Bihar, Madhya Pradesh, Manipur), and Gujarat ratified on 10 Dec 2026. Then it needs the President's assent.",
+    "status": "Watching",
+    "refs": [
+     "D-024"
+    ],
+    "show": [
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "commission-rules",
+    "kind": "risk",
+    "rank": 12,
+    "title": "Commission's own rules",
+    "text": "The Commission will set its own working rules. We follow the 2008 Commission's practice where the new law is silent.",
+    "status": "Our assumption",
+    "refs": [
+     "D-002",
+     "D-003",
+     "D-030"
+    ],
+    "show": [
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "freeze-date",
+    "kind": "risk",
+    "rank": 13,
+    "title": "Freeze date for districts and talukas",
+    "text": "We use today's 34 districts and current talukas. Units created after the Commission's freeze date would not count; units created before it that we missed would.",
+    "status": "Our assumption",
+    "refs": [
+     "D-033",
+     "D-040",
+     "D-053"
+    ],
+    "show": [
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "communities-measured",
+    "kind": "method",
+    "rank": 14,
+    "title": "Which communities we measure",
+    "text": "We compare the share of Scheduled Castes and Scheduled Tribes in each seat, today and in the maps, from village-level Census 2011 figures. We use no other population groups and no voting data. A seat that is unusual compared with rule-following maps is a reason to ask for an explanation, not evidence of intent.",
+    "status": "Method",
+    "refs": [
+     "D-050"
+    ],
+    "show": [
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "women-reservation",
+    "kind": "risk",
+    "rank": 14,
+    "title": "Women's reservation",
+    "text": "One third of seats will be reserved for women, rotated by the Commission. We do not show which seats yet: the rotation rules are not out.",
+    "status": "Watching",
+    "refs": [
+     "D-024"
+    ],
+    "show": [
+     "u2",
+     "seat"
+    ]
+   },
+   {
+    "id": "taluka-strictness",
+    "kind": "risk",
+    "rank": 15,
+    "title": "How strictly talukas are kept whole",
+    "text": "If the Commission keeps talukas whole much more strictly than in 2008, real seats would follow taluka lines more closely than our maps, and seat boundaries would differ.",
+    "status": "Our assumption",
+    "refs": [
+     "D-037"
+    ],
+    "show": [
+     "u2"
+    ]
+   },
+   {
+    "id": "population-band",
+    "kind": "assumption",
+    "rank": 20,
+    "title": "Population band",
+    "text": "Each MLA seat is kept within ±10% of its district's average. The law sets no number; 10% is the 2008 Commission's practice.",
+    "status": "Our assumption",
+    "refs": [
+     "D-003",
+     "D-041"
+    ],
+    "show": [
+     "top3",
+     "marker",
+     "u2",
+     "u12"
+    ],
+    "expert": {
+     "q": "The law gives no tolerance. Is ±10% of the district average (2008 practice) the right band, and should it be measured against the district or the state average?",
+     "who": "Former Commission staff; election-law scholars",
+     "meanwhile": "±10% of the district average, as in 2008."
+    }
+   },
+   {
+    "id": "district-seats",
+    "kind": "assumption",
+    "rank": 21,
+    "title": "MLA seats per district",
+    "text": "District seat counts follow population, rounded by the largest-remainder method, minimum 1.",
+    "status": "Our assumption",
+    "refs": [
+     "D-004"
+    ],
+    "show": [
+     "district",
+     "u2"
+    ]
+   },
+   {
+    "id": "inside-districts",
+    "kind": "assumption",
+    "rank": 22,
+    "title": "MLA seats stay inside districts",
+    "text": "MLA seats do not cross district lines.",
+    "status": "Our assumption (2008 practice)",
+    "refs": [
+     "D-002"
+    ],
+    "show": [
+     "top3",
+     "u2"
+    ]
+   },
+   {
+    "id": "talukas-whole",
+    "kind": "assumption",
+    "rank": 24,
+    "title": "Talukas kept whole where possible",
+    "text": "The law asks the Commission to respect administrative units. In 2008 it split about 3 in 5 talukas. Our maps are tuned to the same rate (60% vs 59% in 2008): they cut along taluka lines when they can, but still split talukas that are too big for one seat or where the numbers don't work.",
+    "status": "Our assumption (strength tuned to 2008, same in every state)",
+    "refs": [
+     "D-037",
+     "D-046"
+    ],
+    "show": [
+     "seat",
+     "district",
+     "u2",
+     "u12"
+    ],
+    "expert": {
+     "q": "How strongly should seats follow taluka / revenue-circle lines? The 2023 Assam map split 89% of today's circles, our maps 75%.",
+     "who": "Former Commission staff; district administrations",
+     "meanwhile": "Gujarat's 2008 strength, the same in every state."
+    }
+   },
+   {
+    "id": "reserved-seats",
+    "kind": "assumption",
+    "rank": 25,
+    "title": "SC and ST seats",
+    "text": "SC seats are first shared among districts by SC population, then go to the seats with the highest SC share in each district. ST seats go to the highest-ST-share seats statewide.",
+    "status": "Our assumption (2008 method)",
+    "refs": [
+     "D-030",
+     "D-007"
+    ],
+    "show": [
+     "seat",
+     "marker",
+     "u2",
+     "mp"
+    ]
+   },
+   {
+    "id": "lok-sabha",
+    "kind": "assumption",
+    "rank": 27,
+    "title": "MP seats (Lok Sabha)",
+    "text": "Each MP seat (Lok Sabha) is made of whole MLA seats and seats are equal in population (within 10%); the number of MLA seats in each may vary (2008 used 7 everywhere; we also show that version). How often they cross district lines is tuned to match 2008 (57% of seats in our maps, 58% in 2008). A statewide map for which no balanced grouping can be found is dropped and counted.",
+    "status": "Set by law (whole ACs, hill seat); equal-population rule: Our assumption",
+    "refs": [
+     "D-008",
+     "D-034",
+     "D-044",
+     "D-045",
+     "D-048",
+     "D-053"
+    ],
+    "show": [
+     "mp",
+     "u2",
+     "u12"
+    ],
+    "expert": {
+     "q": "Should MP seats (Lok Sabha) keep exactly 7 MLA seats each, as in 2008, or vary in size so that every seat is equal in population?",
+     "who": "Constitutional lawyers; former Commission staff; people from the Barak valley and the hill districts",
+     "meanwhile": "Seat sizes vary (equal population); the 7-each version is kept for comparison."
+    }
+   },
+   {
+    "id": "comparison-map",
+    "kind": "assumption",
+    "rank": 28,
+    "title": "What we compare against",
+    "text": "We compare with the 2008 map, the one in force today.",
+    "status": "Method",
+    "refs": [
+     "D-028",
+     "D-043",
+     "D-053"
+    ],
+    "show": [
+     "seat",
+     "u2"
+    ]
+   },
+   {
+    "id": "many-maps",
+    "kind": "method",
+    "rank": 29,
+    "title": "Not one map but many",
+    "text": "We show the range of maps the rules allow (thousands of legal plans), not one answer.",
+    "status": "Method",
+    "refs": [
+     "D-026",
+     "D-029"
+    ],
+    "show": [
+     "top3",
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "sampler-check",
+    "kind": "method",
+    "rank": 30,
+    "title": "Checked with a second sampling method",
+    "text": "The maps are drawn with ReCom, a standard method for sampling rule-following maps. We checked it against reversible ReCom, a slower variant whose target is known exactly, in four Gujarat districts (Dahod, Rajkot, Vadodara, Ahmedabad). The odds agreed to within the random variation between runs. Our modelling choices, such as keeping talukas whole, change the odds far more than the choice of sampler.",
+    "status": "Method",
+    "refs": [
+     "D-052"
+    ],
+    "show": [
+     "u2",
+     "method"
+    ]
+   },
+   {
+    "id": "inside-cities",
+    "kind": "limitation",
+    "rank": 40,
+    "title": "Inside cities",
+    "text": "Inside big cities, population is spread from ward and building data and is approximate. Ahmedabad uses exact wards; other cities are less exact.",
+    "status": "Known limitation",
+    "refs": [
+     "D-019",
+     "D-020",
+     "D-021",
+     "D-022",
+     "D-023"
+    ],
+    "show": [
+     "seat",
+     "marker",
+     "u2"
+    ]
+   },
+   {
+    "id": "city-talukas",
+    "kind": "limitation",
+    "rank": 41,
+    "title": "City talukas",
+    "text": "Some city areas are placed in their current taluka by map overlay; accuracy ranges from about 99% (Ahmedabad, Surat) to about 42% (Bhavnagar, Jamnagar).",
+    "status": "Known limitation",
+    "refs": [
+     "D-033"
+    ],
+    "show": [
+     "u2"
+    ]
+   },
+   {
+    "id": "old-comparison-approx",
+    "kind": "limitation",
+    "rank": 42,
+    "title": "2008 comparison",
+    "text": "2008 seat counts for today's districts are estimates (≈), because the 2008 map used older districts. One 2008 seat (Surat North) is missing from the source map.",
+    "status": "Known limitation",
+    "refs": [
+     "D-035",
+     "D-028"
+    ],
+    "show": [
+     "district",
+     "marker",
+     "u2"
+    ]
+   },
+   {
+    "id": "old-population",
+    "kind": "limitation",
+    "rank": 43,
+    "title": "Old population",
+    "text": "The law uses 2011 population. Today's populations differ, especially in fast-growing cities.",
+    "status": "Set by law; sensitivity planned",
+    "refs": [
+     "D-031"
+    ],
+    "show": [
+     "u2"
+    ]
+   },
+   {
+    "id": "map-cleanup",
+    "kind": "limitation",
+    "rank": 48,
+    "title": "Map clean-up",
+    "text": "Three thin slivers in Ahmedabad (775 people) were merged into neighbouring wards so the map could be drawn.",
+    "status": "Known limitation (minor)",
+    "refs": [
+     "D-036"
+    ],
+    "show": [
+     "u2"
+    ]
+   }
+  ]
+ }
+}

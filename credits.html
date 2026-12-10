@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data and credits · Seats 2026</title>
+<meta name="description" content="Where every number on Seats 2026 comes from, its licence, and who made the site.">
+<meta property="og:title" content="Data and credits · Seats 2026">
+<meta property="og:description" content="Where every number on Seats 2026 comes from, its licence, and who made the site.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://paramrajpura.github.io/Pariseeman2026/credits.html">
+<meta property="og:image" content="https://paramrajpura.github.io/Pariseeman2026/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://paramrajpura.github.io/Pariseeman2026/og-card.png">
+<link rel="stylesheet" href="style.css?v=17">
+</head>
+<body>
+<nav class="nav wrap"></nav>
+<div id="u1" class="u1"></div>
+<header class="top"><div class="wrap">
+  <p class="kicker" id="kicker">Delimitation 2026 · data and credits</p>
+  <h1>Data and credits <span>where every number comes from</span></h1>
+  <p class="lede">Seats 2026 is an independent side project. No party, candidate or government funds it or has seen it before publication.
+    It uses no voting or party data. The method and every assumption are on this site; the code will follow.</p>
+</div></header>
+
+<main class="wrap courts">
+<section>
+  <h2>Data</h2>
+  <div class="tablewrap"><table class="ctab">
+    <thead><tr><th>Data</th><th>From</th><th>Licence</th><th>What we use it for</th></tr></thead>
+    <tbody>
+      <tr><td>Population, SC and ST counts per village and town</td><td>Census of India 2011, Primary Census Abstract</td><td>Government of India open data</td><td>Every population and SC/ST figure</td></tr>
+      <tr><td>Village and town boundaries</td><td>SHRUG v2.2 (Development Data Lab), Census 2011 village polygons</td><td>CC BY-NC-SA 4.0</td><td>The pieces every map is built from</td></tr>
+      <tr><td>Today's districts and talukas</td><td>Local Government Directory (LGD), Government of India</td><td>Government of India open data</td><td>Keeping seats inside today's districts</td></tr>
+      <tr><td>Today's MLA seats, Gujarat</td><td>Delimitation Order 2008, Schedule IX; map digitised by R. Susewind (2014)</td><td>Order: public document; map: CC BY-NC-SA</td><td>"Your seat today" and the before/after comparison</td></tr>
+      <tr><td>Today's MLA seats, Assam</td><td>Election Commission of India, Assam delimitation order 2023 and its results-portal constituency shapes</td><td>Public documents</td><td>The Assam comparison map</td></tr>
+      <tr><td>Today's MLA seats, Bihar</td><td>Delimitation Order 2008, as mapped in the LGD/Bharatmaps constituency layer (Government of India), via ramSeraph's indian_admin_boundaries mirror</td><td>CC0; credit to the government source</td><td>The Bihar comparison map</td></tr>
+      <tr><td>Ahmedabad wards</td><td>DataMeet, from the Ahmedabad Municipal Corporation map</td><td>CC BY-SA 2.5 IN</td><td>Splitting the city into wards</td></tr>
+      <tr><td>Rajkot wards</td><td>Rajkot Municipal Corporation public map server (2020)</td><td>Not stated by the publisher</td><td>Splitting the city into wards (the ward shapes appear on our map)</td></tr>
+      <tr><td>Ward SC/ST figures, Ahmedabad and Rajkot</td><td>Gujarat State Election Commission ward reservation orders</td><td>Public documents</td><td>SC/ST figures inside the two cities</td></tr>
+      <tr><td>Building footprints</td><td>Microsoft Global ML Building Footprints</td><td>ODbL</td><td>Estimating where people live inside other large towns</td></tr>
+      <tr><td>Polling station locations (2017)</td><td>A public 2017 compilation</td><td>Not stated</td><td>Weights only, inside cities; never shown or redistributed</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">These maps show constituencies inside one state and are not maps of India's borders.
+    Outer edges are approximate, taken from Census 2011 village maps and the 2008 constituency map,
+    and are not a statement on any international or interstate boundary. For official boundaries, see the
+    <a href="https://surveyofindia.gov.in/">Survey of India</a>.</p>
+</section>
+
+<section>
+  <h2>Software</h2>
+  <ul>
+    <li><b>GerryChain</b> (MGGG Redistricting Lab) for drawing the rule-following maps with the ReCom method.</li>
+    <li><b>GeoPandas, Shapely, NetworkX, NumPy, pandas</b> for the data work; <b>MapLibre GL JS</b> for the maps on this site.</li>
+  </ul>
+</section>
+
+<section id="visits">
+  <h2>Visit counts</h2>
+  <p>We count visits with <a href="https://www.goatcounter.com/">GoatCounter</a>: no cookies and no personal data.
+    It records which pages are opened, which site or link a visitor came from, the country, the device type,
+    and a few clicks (which view is picked, video plays, the "Was this page useful?" buttons). It never records
+    what you type in the search box or which place you look up.</p>
+</section>
+
+<section id="licence">
+  <h2>Licence and how to cite</h2>
+  <p>The maps, data files and text on this site are published under
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">Creative Commons Attribution-NonCommercial-ShareAlike 4.0</a> (CC BY-NC-SA 4.0),
+    the same terms as the village boundaries and the 2008 MLA-seat map they are built on. In short:</p>
+  <ul>
+    <li><b>Credit:</b> name Seats 2026 and link to this site.</li>
+    <li><b>No commercial use:</b> they may not be sold or used in paid products or services, including paid reports built on these maps.</li>
+    <li><b>Share alike:</b> anything you make from them must carry the same licence.</li>
+  </ul>
+  <p>Newsrooms, researchers and public-interest groups are welcome to use them on these terms. For any other use, ask first through the feedback form.
+    The code is not yet published; its licence will be stated when it is.</p>
+  <p><b>Cite as:</b> Seats 2026 (Pariseeman 2026), an independent project on delimitation 2026. https://paramrajpura.github.io/Pariseeman2026/ (add the date you used it).</p>
+</section>
+
+<section>
+  <h2>Check it yourself</h2>
+  <ul>
+    <li>Every methodological choice is written down with its reason in the decision register (D-001 onwards), and each item on
+      <a id="chg" href="changes.html">What could change this</a> cites it.</li>
+    <li id="repoline">The code and the full decision register will be published in a public repository.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Corrections and contact</h2>
+  <p id="contact">If you find a mistake, or a number you cannot reproduce, please tell us. Corrections are listed with their date.</p>
+</section>
+</main>
+<footer class="wrap foot"><span>Not legal advice. Not a prediction: the real map will be drawn by the Delimitation Commission.</span></footer>
+<script src="common.js?v=10"></script>
+<script>
+  renderNav("credits.html");
+  document.getElementById("kicker").textContent = `Delimitation 2026 · ${STATES[STATE]} · data and credits`;
+  document.getElementById("chg").href = href("changes.html");
+  if (typeof REPO !== "undefined" && REPO) {
+    document.getElementById("repoline").innerHTML += ` The site itself is on <a href="${REPO}">GitHub</a>.`;
+    document.getElementById("contact").innerHTML += ` <a href="${FEEDBACK}">Open an issue on GitHub</a> (a free account is needed).`;
+  }
+</script>
+</body>
+</html>
